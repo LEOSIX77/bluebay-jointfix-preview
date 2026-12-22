@@ -1,5 +1,5 @@
 (async()=>{
-const canvas=$('canvas'),stage=$('.stage'),fallback=$('.fallback')
+const canvas=$('canvas'),stage=$('.pets'),fallback=$('.fallback')
 if(reduce||!navigator.gpu)return
 const adapter=await navigator.gpu.requestAdapter()
 if(!adapter)return
@@ -13,10 +13,10 @@ let corners=array<vec2f,6>(vec2f(-1,-1),vec2f(1,-1),vec2f(-1,1),vec2f(-1,1),vec2
 let a=f32(i%110u)/109.*2.-1.;
 let b=f32(i/110u)/65.;
 let z=1.35-b*.74;
-let x=(a*1.36+u.y*.06*b)/z;
-let y=(.27-b*.76+.13*sin(a*4.+u.x*.6+b*5.)+.08*cos(b*6.+a*3.-u.x*.45)+u.z*.08*b)/z;
+let x=(a*1.18+u.y*.06*b)/z;
+let y=(.62-b*1.42+.13*sin(a*4.+u.x*.6+b*5.)+.08*cos(b*6.+a*3.-u.x*.45)+u.z*.08*b)/z;
 let k=exp(-50.*pow(abs(x-1.6*sin(u.x*.38)),2.));
-let r=(.002+.002*k)/z;
+let r=(.0026+.003*k)/z;
 var o:Out;
 o.p=vec4f(vec2f(x,y)+corners[v]*vec2f(r,r*u.w),0,1);
 let alpha=(.19+.53*k)*sin(b*3.14159);
