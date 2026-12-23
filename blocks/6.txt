@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=2">
 <div class="jf-campaign" lang="zh-Hant">
 <section class="catalog" aria-labelledby="catalog-title">
 <h2 id="catalog-title">優彈力關節專護保健粉</h2>

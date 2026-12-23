@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=2">
 <div class="jf-campaign" lang="zh-Hant">
 <section id="study" class="grid"><h2>小鼠複方研究的四項觀察</h2><div id="choices" role="group" aria-label="切換研究指標"></div><div id="results" aria-live="polite"></div>
 </section>

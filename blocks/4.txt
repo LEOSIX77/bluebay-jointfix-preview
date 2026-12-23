@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=2">
 <div class="jf-campaign" lang="zh-Hant">
 <section id="jf-feedback" class="grid"><div class="feedback"><div><h2>超過九成受訪飼主有感</h2><small>優彈力使用者問卷 · 飼主個人觀察</small></div><div class="metrics"><div><b>90.9%</b>較少舔拭關節</div><div><b>93.9%</b>更願意走動</div></div><div class="rating"><div><span>適口性</span><i aria-hidden="true">★★★★★</i><em>4.5 <small>/ 5</small></em></div><div><span>保健效果</span><i aria-hidden="true">★★★★★</i><em>4.5 <small>/ 5</small></em></div></div></div></section>
 <script>

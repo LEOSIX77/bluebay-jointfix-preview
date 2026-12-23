@@ -46,3 +46,19 @@
 @media(max-width:760px){.jf-campaign #offer .deal .details-link{padding:.48em .78em;gap:.36em}}.jf-campaign .formula .insurance{font-size:13px;color:#42647c;text-underline-offset:3px;padding:6px 8px 10px}
 
 .jf-campaign #jf-feedback{padding-top:1px}.jf-campaign{box-sizing:border-box}
+@layer jfStorefront {
+/* Keep storefront image caps and link state colors out of the campaign. */
+.jf-campaign .hero.A .real picture{display:contents!important}
+.jf-campaign .hero.A .real img,.jf-campaign .packs .pack-unit img{
+ max-width:none!important;max-height:none!important;width:153.846%!important;height:auto!important;
+ display:block!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important
+}
+@media(max-width:760px){.jf-campaign .hero.A .real img{width:100%!important}}
+.jf-campaign .hero.A .people img{max-width:none!important;width:auto!important;height:100%!important;margin:0!important}
+.jf-campaign .hero.A a.cta:any-link,.jf-campaign .hero.A a.cta:any-link *{
+ color:#fff!important;-webkit-text-fill-color:#fff!important;text-decoration:none!important;font-weight:700!important
+}
+.jf-campaign .hero.A .people span,.jf-campaign .hero.A .people b{color:#273f4c!important;font-weight:700!important}
+.jf-campaign .hero.A h1{margin:0!important;padding:0!important;font-weight:900!important}
+.jf-campaign #offer a.details-link:any-link{color:#b83c00!important;text-decoration:none!important}
+}

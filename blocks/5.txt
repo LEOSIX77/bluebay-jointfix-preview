@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=2">
 <div class="jf-campaign" lang="zh-Hant">
 <section class="formula">
 <h2>讓毛孩開心跑跳，從每天補充開始</h2>
