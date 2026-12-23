@@ -62,3 +62,19 @@
 .jf-campaign .hero.A h1{margin:0!important;padding:0!important;font-weight:900!important}
 .jf-campaign #offer a.details-link:any-link{color:#b83c00!important;text-decoration:none!important}
 }
+
+@layer jfStorefront {
+@container (max-width:760px){
+.jf-campaign footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!important;grid-template-columns:49% 51%!important;align-items:stretch!important;padding:0!important}
+.jf-campaign #offer .photopanel{height:auto!important;align-self:stretch}
+.jf-campaign #offer .photopanel img{height:100%!important;width:100%!important;max-height:none!important;object-fit:cover!important}
+.jf-campaign #offer .deal{padding:3cqw 0 3.5cqw!important;min-width:0;box-sizing:border-box;gap:0!important}
+.jf-campaign #offer .deal>*{flex:none!important;padding-block:0!important}
+.jf-campaign #offer .deal strong,.jf-campaign #offer .deal h2{margin:0!important;line-height:1.2!important}
+.jf-campaign #offer .deal p{margin:1.6cqw auto 2.2cqw!important;line-height:1.55!important}
+.jf-campaign #offer .deal b{margin:2cqw auto 3cqw!important;line-height:1.02!important}
+.jf-campaign #offer .deal b span{line-height:.84!important}
+.jf-campaign #offer .deal .details-link{margin:0!important;min-height:44px!important;padding:.48em .72em!important;line-height:1.2!important}
+}
+}
+@layer jfStorefront{.jf-campaign #offer .deal h2{margin:0!important;padding:0!important;line-height:1.2!important}}
