@@ -1,0 +1,23 @@
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<div class="jf-campaign" lang="zh-Hant">
+<section id="jf-feedback" class="grid"><div class="feedback"><div><h2>超過九成受訪飼主有感</h2><small>優彈力使用者問卷 · 飼主個人觀察</small></div><div class="metrics"><div><b>90.9%</b>較少舔拭關節</div><div><b>93.9%</b>更願意走動</div></div><div class="rating"><div><span>適口性</span><i aria-hidden="true">★★★★★</i><em>4.5 <small>/ 5</small></em></div><div><span>保健效果</span><i aria-hidden="true">★★★★★</i><em>4.5 <small>/ 5</small></em></div></div></div></section>
+<script>
+(()=>{const root=document.currentScript.parentElement;
+
+const $=s=>root.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+if(!reduce){
+const enter=new IntersectionObserver((entries,observer)=>entries.forEach(e=>{
+if(!e.isIntersecting)return
+observer.unobserve(e.target)
+e.target.animate([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:570,easing:'ease-out'})
+e.target.querySelectorAll('.stick').forEach((bar,i)=>bar.animate([{transform:'scaleY(0)'},{transform:'scaleY(1)'}],{duration:560,delay:i*90,fill:'backwards'}))
+e.target.querySelectorAll('.metrics b').forEach(b=>{const start=performance.now(),n=parseFloat(b.textContent)
+function tick(now){let t=Math.min(1,Math.max(0,(now-start)/950));b.textContent=(n*(1-(1-t)**3)).toFixed(1)+'%';if(t<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})
+}),{threshold:.22})
+root.querySelectorAll('#choices,#results,.feedback').forEach(e=>enter.observe(e))
+}
+
+})();
+</script>
+</div>

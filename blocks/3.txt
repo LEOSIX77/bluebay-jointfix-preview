@@ -1,0 +1,44 @@
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<div class="jf-campaign" lang="zh-Hant">
+<section id="study" class="grid"><h2>小鼠複方研究的四項觀察</h2><div id="choices" role="group" aria-label="切換研究指標"></div><div id="results" aria-live="polite"></div>
+</section>
+<script>
+(()=>{const root=document.currentScript.parentElement;
+
+const $=s=>root.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+const data=[
+ ['日常活力狀態',[-5,-21,-11,-8],'天天補充營養，幫毛孩維持滿滿好活力！',-30,0,'活力分數越接近 0，代表日常活力狀態越佳'],
+ ['負擔分數',[0,3.2,0,0],'日常營養打底，維持毛孩輕鬆自在的好狀態！',0,4,'負擔分數越低，代表活動越輕鬆'],
+ ['關鍵部位穩定度',[-.03,.05,-.06,-.12],'給予關鍵營養補給，幫助維持穩定不費力！',-.2,.2,'膝關節寬度變化（mm）｜負值代表寬度減少'],
+ ['關鍵保護力維持',[7.4,4.8,6.4,6.6],'補充關鍵營養素，把日常保護力好好守住！',0,8,'軟骨面積（×10⁶ pixel）｜數值越高，保留面積越大']
+]
+const paths=[
+'M6 25Q4 20 11 15Q16 11 19 18L23 23Q25 30 17 29L12 28Q7 31 6 25ZM6 10a2 3 0 1 0 .1 0M12 5a2 3 0 1 0 .1 0M19 5a2 3 0 1 0 .1 0M25 10a2 3 0 1 0 .1 0',
+'M5 3L15 13A5 5 0 1 1 10 18L2 10M29 16L20 19A5 5 0 1 0 22 25L30 23M20 3V10L27 8M20 10L29 2',
+'M3 7H29M3 25H29M16 10V22M12 14L16 10L20 14M12 18L16 22L20 18M7 2H25M7 30H25',
+'M2 10L16 3L30 10L16 17ZM2 16L16 23L30 16M2 22L16 29L30 22']
+const icon=i=>'<svg aria-hidden="true" viewBox="0 0 32 32" width="32" height="32" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>'
+const buttons=data.map(([name],i)=>{
+let btn=document.createElement('button');btn.textContent=['日常活力','負擔分數','穩定度','保護力'][i];btn.onclick=()=>show(i);btn.setAttribute('aria-controls','results');$('#choices').append(btn);return btn})
+function show(i){
+buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+const [title,d,msg,lo,hi,guide]=data[i],k=100/(hi-lo)
+$('#results').innerHTML='<div class="summary"><strong>'+icon(i)+'指標 '+(i+1)+'｜'+title+'</strong><p>'+msg+'</p><div class="guide">'+guide+'</div></div><div class="graph" style="--zero:'+(-lo*k)+'%">'+d.map((v,j)=>'<div class="col"><div class="stick" style="--c:'+['#7b97ac','#f58938','#33a6bb','#18538c'][j]+';bottom:'+((Math.min(0,v)-lo)*k)+'%;height:'+Math.abs(v)*k+'%;transform-origin:'+(v<0?'top':'bottom')+'"></div><b style="'+(v<0?'top:'+((hi-v)*k)+'%':'bottom:'+((v-lo)*k)+'%')+'">'+(i===2&&v>0?'+':'')+v.toFixed([1,v?1:0,2,1][i])+'</b><span>'+['健康基準','高負擔組<br>（未保養）','日常保養<br>（低劑量）','加強保養<br>（高劑量）'][j]+'</span></div>').join('')+'</div>'
+}
+show(0)
+if(!reduce){
+const enter=new IntersectionObserver((entries,observer)=>entries.forEach(e=>{
+if(!e.isIntersecting)return
+observer.unobserve(e.target)
+e.target.animate([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:570,easing:'ease-out'})
+e.target.querySelectorAll('.stick').forEach((bar,i)=>bar.animate([{transform:'scaleY(0)'},{transform:'scaleY(1)'}],{duration:560,delay:i*90,fill:'backwards'}))
+e.target.querySelectorAll('.metrics b').forEach(b=>{const start=performance.now(),n=parseFloat(b.textContent)
+function tick(now){let t=Math.min(1,Math.max(0,(now-start)/950));b.textContent=(n*(1-(1-t)**3)).toFixed(1)+'%';if(t<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})
+}),{threshold:.22})
+root.querySelectorAll('#choices,#results,.feedback').forEach(e=>enter.observe(e))
+}
+
+})();
+</script>
+</div>

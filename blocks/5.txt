@@ -1,0 +1,44 @@
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=1">
+<div class="jf-campaign" lang="zh-Hant">
+<section class="formula">
+<h2>讓毛孩開心跑跳，從每天補充開始</h2>
+<p>優彈力關節專護保健粉｜天天補充關鍵營養</p>
+<div class="zero"><span><b>0</b>額外調味劑</span><span><b>0</b>消炎藥</span><span><b>0</b>西藥成分</span></div>
+<h2 class="compare-title">同是Ⅱ型膠原蛋白，差在哪裡？</h2>
+<div class="protein">
+<div><h3>非變性Ⅱ型膠原蛋白</h3><svg viewBox="0 0 240 80" aria-hidden="true" id="helix"></svg><b>三股螺旋</b><p>保留完整的螺旋結構</p></div>
+<div><h3>優彈力日本專利<wbr>Ⅱ型膠原蛋白</h3><svg viewBox="0 0 240 80" aria-hidden="true" id="chains"></svg><b>小分子胜肽</b><p>水解後形成較短的胜肽鏈</p></div></div>
+<div class="takeaway">優彈力先將膠原蛋白水解成小分子胜肽，加強消化吸收</div>
+<a class="insurance" href="https://www.bluebaypetfood.com/pages/3000w-product-liability-insurance" target="_blank" rel="noopener">本產品已投保3000萬產品責任險</a>
+</section>
+<script>
+(()=>{const root=document.currentScript.parentElement;
+const motion=matchMedia('(prefers-reduced-motion: reduce)'),clamp=n=>Math.min(1,Math.max(0,n))
+const colors=['#057aab','#71bfd3','#2b508e']
+function bead(target,i){
+ const el=document.createElementNS('http://www.w3.org/2000/svg','circle')
+ el.setAttribute('fill',colors[i]);root.querySelector('#'+target).append(el);return el
+}
+const helix=Array.from({length:3},(_,i)=>Array.from({length:47},()=>bead('helix',i)))
+const chain=Array.from({length:4},(_,j)=>Array.from({length:6},()=>bead('chains',j%2)))
+function draw(t){
+ helix.forEach((row,i)=>row.forEach((e,j)=>{
+ const a=j*.29+i*2.0944+t*1.2,z=Math.cos(a)
+ e.setAttribute('cx',9+j*4.83);e.setAttribute('cy',40+19*Math.sin(a));e.setAttribute('r',4+z);e.setAttribute('opacity',.7+.29*z)
+ }))
+ const a=clamp((t%5-1)/1.25)*clamp((5-t%5)/.8),p=a*a*(3-2*a)
+ chain.forEach((row,i)=>row.forEach((e,j)=>{
+ const k=i*6+j
+ e.setAttribute('cx',28+k*8+(i-1.5)*13*p);e.setAttribute('r',4.5)
+ e.setAttribute('cy',40+9*Math.sin(k*.57+t)+p*((i%2?1:-1)*13+Math.sin(i+t*2)*4))
+ }))
+}
+let frame=0,seen=false,last=0
+function run(t){if(t-last>40){draw(t*.001);last=t}frame=requestAnimationFrame(run)}
+function start(){cancelAnimationFrame(frame);if(motion.matches)draw(3);else if(seen)frame=requestAnimationFrame(run)}
+draw(3);motion.addEventListener('change',start)
+new IntersectionObserver(([e])=>{seen=e.isIntersecting;start()}).observe(root.querySelector('.protein'))
+
+})();
+</script>
+</div>
