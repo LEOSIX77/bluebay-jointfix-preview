@@ -132,4 +132,17 @@
 @media(max-width:760px){.jf-campaign .hero.A a.cta,.jf-campaign .hero.A a.cta:hover{top:114.32cqw;clip-path:polygon(14% 100%,100% 0,100% 100%)}
 .jf-campaign .hero.A a.cta span{left:auto;right:5%;bottom:3.4cqw;font-size:5.25cqw}
 .jf-campaign .hero.A .real{width:13.2%;left:10.7%;top:49.1cqw}}
-@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .real{animation:none}}@media(min-width:761px){.jf-campaign .hero.A .people span{bottom:10%}}@media(max-width:760px){.jf-campaign .hero.A .signature{top:68%}}/*jfend*/
+@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .real{animation:none}}@media(min-width:761px){.jf-campaign .hero.A .people span{bottom:10%}}@media(max-width:760px){.jf-campaign .hero.A .signature{top:68%}}/*names15*/@media(min-width:761px){
+.jf-campaign .hero.A .people span,.jf-campaign .hero.A .people span+span{bottom:auto;top:4%;left:auto;right:72%;font-size:1.55cqw;line-height:1.32;text-align:right;color:white;text-shadow:0 1px 4px #035565}
+.jf-campaign .hero.A .people span+span{left:81.5%;right:auto;text-align:left;white-space:nowrap}
+.jf-campaign .hero.A .people span b{display:block;font-size:2.3cqw;line-height:1.25;color:#ffebae}
+}
+@media(max-width:760px){
+.jf-campaign .hero.A{height:148cqw}
+.jf-campaign .hero.A .signature{top:37.9%;height:auto;display:block;position:absolute;color:white;text-shadow:0 1px 3px #035565;font-size:3cqw;line-height:1.35}
+.jf-campaign .hero.A .signature span,.jf-campaign .hero.A .signature span+span{position:absolute;bottom:0;left:26%;border:0;padding:0;white-space:nowrap;text-align:left}
+.jf-campaign .hero.A .signature span+span{left:auto;right:10%;text-align:right}
+.jf-campaign .hero.A .signature span b{display:block;color:#ffebae;font-size:4cqw}
+.jf-campaign .hero.A .people{bottom:18%}.jf-campaign .hero.A .real{top:59cqw}.jf-campaign .hero.A .spark:nth-of-type(7){left:96%!important}
+.jf-campaign .hero.A a.cta,.jf-campaign .hero.A a.cta:hover{top:121.32cqw}
+}/*jfend*/
