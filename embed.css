@@ -132,4 +132,4 @@
 @media(max-width:760px){.jf-campaign .hero.A a.cta,.jf-campaign .hero.A a.cta:hover{top:114.32cqw;clip-path:polygon(14% 100%,100% 0,100% 100%)}
 .jf-campaign .hero.A a.cta span{left:auto;right:5%;bottom:3.4cqw;font-size:5.25cqw}
 .jf-campaign .hero.A .real{width:13.2%;left:10.7%;top:49.1cqw}}
-@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .real{animation:none}}/*jfend*/
+@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .real{animation:none}}@media(min-width:761px){.jf-campaign .hero.A .people span{bottom:10%}}@media(max-width:760px){.jf-campaign .hero.A .signature{top:68%}}/*jfend*/
