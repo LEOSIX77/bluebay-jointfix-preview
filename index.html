@@ -317,7 +317,7 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
 .hero.A .jf-first{top:30.8cqw;right:13.5%;font-size:3.45cqw}
 .hero.A i{top:38.8cqw;right:0;width:100%}
 .hero.A .real{top:50cqw}
-.hero.A .spark:nth-of-type(7){top:42%!important}}/*jfend*/</style>
+.hero.A .spark:nth-of-type(7){top:42%!important}}@media(min-width:761px){.hero.A .people{left:7.5%}.hero.A .real{left:63.5%}}/*jfend*/</style>
 <body><details id="htmlTools">
 <summary>分段複製 HTML</summary>
 <div class="toolsRow">
@@ -353,7 +353,7 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
   status.textContent='正在載入原始碼…'
   try{
    snippets=await Promise.all(Array.from({length:7},async(_,i)=>{
-    const r=await fetch('blocks/'+(i+1)+'.txt?v=9')
+    const r=await fetch('blocks/'+(i+1)+'.txt?v=10')
     if(!r.ok)throw Error()
     return r.text()
    }))
