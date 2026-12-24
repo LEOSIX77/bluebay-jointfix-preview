@@ -318,11 +318,11 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
 .hero.A i{top:38.8cqw;right:0;width:100%}
 .hero.A .real{top:50cqw}
 .hero.A .spark:nth-of-type(7){top:42%!important}}@media(min-width:761px){.hero.A .people{left:7.5%}.hero.A .real{left:63.5%}}/*band11*/.hero.A .real{z-index:1;pointer-events:none}
-.hero.A a.cta,.hero.A a.cta:hover{left:-5%;right:auto;bottom:auto;width:110%;height:19cqw;top:61.15cqw;transform:skewY(-13deg);transform-origin:top left;padding:0;border-radius:0;box-shadow:none;background:linear-gradient(95deg,#fa7521,#d34a00 70%,#c74100);color:white;text-decoration:none;display:block;z-index:0}
-.hero.A a.cta span{position:absolute;left:62.5%;top:11.65cqw;line-height:1.15;font-size:3.6cqw;letter-spacing:.03em;white-space:nowrap;transform:skewY(13deg) rotate(-13deg);transform-origin:left center}
+.hero.A a.cta,.hero.A a.cta:hover{left:0;right:0;bottom:-1px;width:100%;height:auto;top:36.91cqw;transform:none;clip-path:polygon(0 23.09cqw,100% 0,100% 100%,0 100%);padding:0;border-radius:0;box-shadow:none;background:linear-gradient(95deg,#fa7521,#d34a00 70%,#c74100);color:white;text-decoration:none;display:block;z-index:0}
+.hero.A a.cta span{position:absolute;right:4.5%;bottom:4.4cqw;line-height:1.15;font-size:3.6cqw;letter-spacing:.03em;white-space:nowrap;transform:none}
 .hero.A a.cta:hover span{text-shadow:0 1px 9px #ffbf76}
 @media(min-width:761px){.hero.A{height:65.5cqw}.hero.A .people{height:40.5cqw}.hero.A:before{clip-path:polygon(0 0,100% 0,100% 28.08cqw,0 51.168cqw)}.hero.A .real{left:61.8%;top:29.6cqw}}
-@media(max-width:760px){.hero.A .signature{top:71%;bottom:auto;background:transparent;box-shadow:none;text-shadow:0 1px 3px white,0 0 5px white;z-index:2}.hero.A .people{mask-image:linear-gradient(black 94%,transparent)}.hero.A a.cta,.hero.A a.cta:hover{top:139cqw;height:17cqw;transform:skewY(-17.23deg)}.hero.A a.cta span{left:32%;top:5.3cqw;font-size:5.5cqw;transform:skewY(17.23deg) rotate(-17.23deg)}}/*jfend*/</style>
+@media(max-width:760px){.hero.A .signature{top:71%;bottom:auto;background:transparent;box-shadow:none;text-shadow:0 1px 3px white,0 0 5px white;z-index:2}.hero.A .people{mask-image:linear-gradient(black 94%,transparent)}.hero.A a.cta,.hero.A a.cta:hover{top:106.43cqw;clip-path:polygon(0 31.02cqw,100% 0,100% 100%,0 100%)}.hero.A a.cta span{right:0;left:0;text-align:center;bottom:3.8cqw;font-size:5.5cqw}}/*jfend*/</style>
 <body><details id="htmlTools">
 <summary>分段複製 HTML</summary>
 <div class="toolsRow">
@@ -358,7 +358,7 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
   status.textContent='正在載入原始碼…'
   try{
    snippets=await Promise.all(Array.from({length:7},async(_,i)=>{
-    const r=await fetch('blocks/'+(i+1)+'.txt?v=11')
+    const r=await fetch('blocks/'+(i+1)+'.txt?v=12')
     if(!r.ok)throw Error()
     return r.text()
    }))
