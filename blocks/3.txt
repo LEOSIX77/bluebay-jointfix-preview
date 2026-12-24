@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=2">
+<link rel="stylesheet" href="https://leosix77.github.io/bluebay-jointfix-preview/embed.css?v=4">
 <div class="jf-campaign" lang="zh-Hant">
 <section id="study" class="grid"><h2>小鼠複方研究的四項觀察</h2><div id="choices" role="group" aria-label="切換研究指標"></div><div id="results" aria-live="polite"></div>
 </section>
@@ -10,7 +10,7 @@ const data=[
  ['日常活力狀態',[-5,-21,-11,-8],'天天補充營養，幫毛孩維持滿滿好活力！',-30,0,'活力分數越接近 0，代表日常活力狀態越佳'],
  ['負擔分數',[0,3.2,0,0],'日常營養打底，維持毛孩輕鬆自在的好狀態！',0,4,'負擔分數越低，代表活動越輕鬆'],
  ['關鍵部位穩定度',[-.03,.05,-.06,-.12],'給予關鍵營養補給，幫助維持穩定不費力！',-.2,.2,'膝關節寬度變化（mm）｜負值代表寬度減少'],
- ['關鍵保護力維持',[7.4,4.8,6.4,6.6],'補充關鍵營養素，把日常保護力好好守住！',0,8,'軟骨面積（×10⁶ pixel）｜數值越高，保留面積越大']
+ ['關鍵保護力維持',[7.4,4.8,6.4,6.6],'補充關鍵營養素，把日常保護力好好守住！',0,8,'保護層面積（×10⁶ pixel）｜數值越高，保留面積越大']
 ]
 const paths=[
 'M6 25Q4 20 11 15Q16 11 19 18L23 23Q25 30 17 29L12 28Q7 31 6 25ZM6 10a2 3 0 1 0 .1 0M12 5a2 3 0 1 0 .1 0M19 5a2 3 0 1 0 .1 0M25 10a2 3 0 1 0 .1 0',
