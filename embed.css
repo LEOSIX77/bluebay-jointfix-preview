@@ -106,4 +106,18 @@
 .jf-campaign .hero.A i{left:0;top:32cqw}
 .jf-campaign .hero.A .jf-first{left:auto;right:13%;top:6.5cqw}
 .jf-campaign .hero.A .real{top:44cqw}
-}/*jfend*/
+}/*align9*/.jf-campaign .hero.A h1{left:10.65%}
+.jf-campaign .hero.A strong{left:44.65%}
+.jf-campaign .hero.A i{left:auto;right:10.65%;top:14.95cqw;line-height:1.15}
+.jf-campaign .hero.A .jf-first{left:auto;right:10.65%;top:9.85cqw;font-size:1.85cqw;padding:.22em .55em;transform:none!important}
+.jf-campaign .hero.A .spark:nth-of-type(7){top:4%!important}
+@media(max-width:760px){
+.jf-campaign .hero.A{height:141cqw}
+.jf-campaign .hero.A h1{left:31%;top:1cqw}
+.jf-campaign .hero.A strong{left:0;width:100%;top:22.5cqw;font-size:5.7cqw;line-height:1.35}
+.jf-campaign .hero.A strong br{display:inline}
+.jf-campaign .hero.A strong br+span{margin-left:-28cqw}
+.jf-campaign .hero.A .jf-first{top:30.8cqw;right:13.5%;font-size:3.45cqw}
+.jf-campaign .hero.A i{top:38.8cqw;right:0;width:100%}
+.jf-campaign .hero.A .real{top:50cqw}
+.jf-campaign .hero.A .spark:nth-of-type(7){top:42%!important}}/*jfend*/
