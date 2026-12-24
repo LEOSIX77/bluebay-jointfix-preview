@@ -78,11 +78,16 @@
 }
 }
 @layer jfStorefront{.jf-campaign #offer .deal h2{margin:0!important;padding:0!important;line-height:1.2!important}}
-/*jfupdate*/@font-face{font-family:JointSong;src:url("https://leosix77.github.io/bluebay-jointfix-preview/joint-song.woff2") format("woff2");font-weight:600;font-display:swap}
-.jf-campaign .hero.A h1{font-family:JointSong,"Noto Serif TC",serif!important;font-weight:600!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+/*jfupdate*/@font-face{font-family:JointSans;src:url("https://leosix77.github.io/bluebay-jointfix-preview/joint-sans.woff2") format("woff2");font-weight:650;font-display:swap}
+.jf-campaign .hero.A h1{font-family:JointSans,"Noto Sans TC",sans-serif!important;font-weight:650!important;text-shadow:none!important;-webkit-text-stroke:0!important}
 .jf-campaign .hero.A .jf-first{position:absolute;z-index:5;top:4.3%;left:73.5%;font:800 2cqw/1.3 "Noto Sans TC","Microsoft JhengHei",sans-serif;letter-spacing:.045em;color:#074d61;white-space:nowrap;background:linear-gradient(110deg,#ffe29a 30%,#fff9d7 46%,#ffe29a 62%) 100% 50%/280% 100%;border:1px solid #fff1bf;border-radius:2em;padding:.25em .72em;box-shadow:0 2px 6px #03435442;transform:rotate(-5deg);animation:jfFirst 4s ease-in-out infinite}
 @keyframes jfFirst{0%,65%,100%{background-position:100% 50%;transform:rotate(-5deg)}25%,50%{background-position:0 50%;transform:translateY(-.13em) rotate(-5deg)}}
 .jf-campaign .formula .zero span b{font:800 clamp(22px,5.9cqw,30px)/1.2 "Noto Sans TC","Microsoft JhengHei",sans-serif!important;display:block;text-align:center;letter-spacing:.03em;color:#008392}
 .jf-campaign .formula .zero span{gap:5px;text-align:center}
 @media(max-width:760px){.jf-campaign .hero.A .jf-first{left:auto;right:3%;top:5.5%;font-size:3.2cqw;padding:.35em .56em}.jf-campaign .hero.A h1{width:74%;left:1.8%;font-size:11.3cqw}.jf-campaign .hero.A .spark:nth-of-type(3){left:2%!important}.jf-campaign .hero.A .spark:nth-of-type(8){top:12%!important;left:94%!important}}
-@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .jf-first{animation:none}}/*jfend*/
+@media(prefers-reduced-motion:reduce){.jf-campaign .hero.A .jf-first{animation:none}}.jf-campaign .preface{display:flex;align-items:center;justify-content:center;gap:2cqw;padding-top:1.8cqw}
+.jf-campaign .preface .jf-logo{display:block;width:12cqw!important;height:auto!important;margin:0!important}
+.jf-campaign .hero.A h1{font-size:10.6cqw;left:13%;top:3.4%;letter-spacing:.02em;line-height:1.14}
+@media(max-width:760px){.jf-campaign .preface{padding-top:3.4cqw;gap:3cqw}.jf-campaign .preface .jf-logo{width:19cqw!important}.jf-campaign .hero.A h1{font-size:14cqw;left:7%;top:1.1%;width:62%;letter-spacing:.08em}}.jf-campaign .hero.A h1{top:3%;left:14%;width:31%;text-align:center;font-size:9.7cqw;line-height:1.1;letter-spacing:.045em;text-indent:.045em}
+.jf-campaign .hero.A h1 .jf-kind{display:block;border-top:.16cqw solid currentColor;padding-top:.36cqw;margin-top:.52cqw;font:600 3.48cqw/1.16 "Noto Sans TC","Microsoft JhengHei",sans-serif;letter-spacing:.27em;text-indent:.27em;color:white}
+@media(max-width:760px){.jf-campaign .hero.A h1{width:38%;left:17%;font-size:11.9cqw;top:.8%}.jf-campaign .hero.A h1 .jf-kind{font-size:4.25cqw;border-top-width:1px}.jf-campaign .hero.A strong{top:17.6%}.jf-campaign .hero.A i{top:24.2%}.jf-campaign .hero.A .jf-first{right:5%;top:5.2%;font-size:3.8cqw}}/*jfend*/
