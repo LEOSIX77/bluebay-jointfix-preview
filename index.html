@@ -322,7 +322,14 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
 .hero.A a.cta span{position:absolute;right:4.5%;bottom:4.4cqw;line-height:1.15;font-size:3.6cqw;letter-spacing:.03em;white-space:nowrap;transform:none}
 .hero.A a.cta:hover span{text-shadow:0 1px 9px #ffbf76}
 @media(min-width:761px){.hero.A{height:65.5cqw}.hero.A .people{height:40.5cqw}.hero.A:before{clip-path:polygon(0 0,100% 0,100% 28.08cqw,0 51.168cqw)}.hero.A .real{left:61.8%;top:29.6cqw}}
-@media(max-width:760px){.hero.A .signature{top:71%;bottom:auto;background:transparent;box-shadow:none;text-shadow:0 1px 3px white,0 0 5px white;z-index:2}.hero.A .people{mask-image:linear-gradient(black 94%,transparent)}.hero.A a.cta,.hero.A a.cta:hover{top:106.43cqw;clip-path:polygon(0 31.02cqw,100% 0,100% 100%,0 100%)}.hero.A a.cta span{right:0;left:0;text-align:center;bottom:3.8cqw;font-size:5.5cqw}}/*jfend*/</style>
+@media(max-width:760px){.hero.A .signature{top:71%;bottom:auto;background:transparent;box-shadow:none;text-shadow:0 1px 3px white,0 0 5px white;z-index:2}.hero.A .people{mask-image:linear-gradient(black 94%,transparent)}.hero.A a.cta,.hero.A a.cta:hover{top:106.43cqw;clip-path:polygon(0 31.02cqw,100% 0,100% 100%,0 100%)}.hero.A a.cta span{right:0;left:0;text-align:center;bottom:3.8cqw;font-size:5.5cqw}}/*float13*/.hero.A a.cta,.hero.A a.cta:hover{top:49.34cqw;clip-path:polygon(30% 100%,100% 0,100% 100%)}
+.hero.A a.cta span{bottom:2.6cqw}
+.hero.A .real{left:62.5%;top:30.8cqw;width:30%;animation:jfHoverBox 3.8s ease-in-out infinite}
+@keyframes jfHoverBox{0%,100%{translate:0 0}50%{translate:0 -1.1cqw}}
+@media(max-width:760px){.hero.A a.cta,.hero.A a.cta:hover{top:114.32cqw;clip-path:polygon(14% 100%,100% 0,100% 100%)}
+.hero.A a.cta span{left:auto;right:5%;bottom:3.4cqw;font-size:5.25cqw}
+.hero.A .real{width:13.2%;left:10.7%;top:49.1cqw}}
+@media(prefers-reduced-motion:reduce){.hero.A .real{animation:none}}/*jfend*/</style>
 <body><details id="htmlTools">
 <summary>分段複製 HTML</summary>
 <div class="toolsRow">
@@ -358,7 +365,7 @@ footer#offer{height:auto!important;min-height:64cqw!important;max-height:none!im
   status.textContent='正在載入原始碼…'
   try{
    snippets=await Promise.all(Array.from({length:7},async(_,i)=>{
-    const r=await fetch('blocks/'+(i+1)+'.txt?v=12')
+    const r=await fetch('blocks/'+(i+1)+'.txt?v=13')
     if(!r.ok)throw Error()
     return r.text()
    }))
